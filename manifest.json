@@ -1,0 +1,9 @@
+{
+  "display_name": "Tavern Pocket Phone",
+  "loading_order": 10,
+  "js": "index.js",
+  "css": "style.css",
+  "author": "ChatGPT",
+  "version": "0.2.0",
+  "homePage": ""
+}
